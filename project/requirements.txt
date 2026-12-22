@@ -1,0 +1,8 @@
+torch==2.11.0
+scikit-learn==1.6.1
+pandas==2.3.3
+numpy==2.3.3
+matplotlib
+seaborn
+joblib
+threadpoolctl
